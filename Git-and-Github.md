@@ -12,4 +12,14 @@ you can live in the "queued diffs" world right up until you need to "curate" the
 
 [getcord/spr: Submit pull requests for individual, amendable, rebaseable commits to GitHub](https://github.com/getcord/spr)
 
+```
 
+protected_branch='develop'
+current_branch=$(git symbolic-ref HEAD | sed -e 's,.*/\(.*\),\1,')
+
+if [ "$current_branch" = "$protected_branch" ]; then
+    echo "You are trying to push to $protected_branch, which is not allowed."
+    exit 1
+fi
+
+```
