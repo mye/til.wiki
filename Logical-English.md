@@ -8,8 +8,14 @@ https://www.doc.ic.ac.uk/~rak/papers/Logical%20English.pdf
 
 https://logicalenglish.logicalcontracts.com/example/LogicalEnglish.swinb
 
+[LE law edu](https://www.doc.ic.ac.uk/~rak/papers/Logical%20English%20for%20Law%20and%20Education%20.pdf)
+[Logical English meets legal English for swaps and derivatives : Artificial Intelligence and Law](https://link.springer.com/article/10.1007/s10506-021-09295-3)
+https://www.doc.ic.ac.uk/~rak/
 
+https://github.com/nikolaimerritt/dissertation/blob/main/subfiles/(5)-type-system.tex
 
+https://github.com/LogicalContracts/LogicalEnglish/blob/main/le_syntax.md
+https://github.com/LogicalContracts/LogicalEnglish/blob/main/le-ui/README.md
 
 ```
 :- module('oecd_test+https://read.oecd-ilibrary.org/taxation/model-tax-convention-on-income-and-on-capital-2017-full-version_g2g972ee-en',[]).
